@@ -1,0 +1,21 @@
+{
+  "name": "reward-h5",
+  "version": "1.0.0",
+  "description": "小学生日历奖励H5应用",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "gh-pages": "^6.1.0",
+    "vite": "^5.0.0"
+  },
+  "homepage": "https://eplayer.gitee.io/reward"
+}
